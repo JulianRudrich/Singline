@@ -44,7 +44,7 @@ transcription.workspace = true
 # at shutdown and on Ctrl+C.
 [target.'cfg(unix)'.dependencies]
 crossterm = "0.29"
-signal-hook = "0.3"
+signal-hook = "0.4"
 terminal-colorsaurus = "1.0"
 
 [target.'cfg(windows)'.dependencies]
